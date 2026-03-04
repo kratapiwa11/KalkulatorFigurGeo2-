@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "figurygeo11", "figurygeo11\figurygeo11.csproj", "{427A26B9-4797-4CFB-8935-97C2AC3A9614}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{427A26B9-4797-4CFB-8935-97C2AC3A9614}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{427A26B9-4797-4CFB-8935-97C2AC3A9614}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{427A26B9-4797-4CFB-8935-97C2AC3A9614}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{427A26B9-4797-4CFB-8935-97C2AC3A9614}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F4B5251-1A45-4758-B4CB-34D653933C64}
+	EndGlobalSection
+EndGlobal
